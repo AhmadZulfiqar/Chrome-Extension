@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hi Zulfiqar!</title>
+    <link rel="shortcut icon" href="/IMG_14181.png" type="image/x-icon">
+  </head>
+  <style>
+    a{
+        text-decoration: none;
+    }
+    body {
+      background-color:#1A1A2E;
+    }
+    .main {
+      display: flex;
+    }
+    .first {
+      font-family: Arial, Helvetica, sans-serif;
+      width: 400px;
+      padding: 20px;
+
+    }
+    #ahmad {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%; /* making image round */
+      box-shadow: 0px 0px 15px 8px #93A5C4;
+      margin-left: 20px;
+      margin-top: 5px;
+      animation-name: ahmad;
+      animation-duration: 2s;
+    }
+    @keyframes ahmad {
+      from {
+        margin-left: -210px;
+      }
+      to {
+        margin-left: 20px;
+      }
+    }
+
+    .second {
+      width: 300px;
+      /* background-color: rosybrown; */
+      display: flex;
+      justify-content: flex-end;
+      margin-right: 40px;
+      padding-top: 10px;
+    }
+    .search {
+      display: flex;
+      justify-content: center;
+      margin-top: 10px;
+      width: 100%;
+    }
+   
+    input {
+      width: 600px;
+      height: 40px;
+      border-radius: 50px;
+      border: none;
+      padding-left: 10px;
+      /* box-shadow: 0px 0px 10px 3px rgb(67, 130, 236); */
+    }
+    input:hover {
+      outline: none;
+      box-shadow: 0px 0px 10px 3px #333352;
+      transition: 0.3s;
+    }
+    button {
+      width: 100px;
+      height: 40px;
+      border-radius: 50px;
+      border: none;
+      background-color: #34345a;
+      margin-left: 5px;
+      /* box-shadow: 0px 0px 10px 3px rgb(67, 130, 236); */
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      font-size: 15px;
+    }
+    .box {
+      width: 750px;
+      display: flex;
+      justify-content: center;
+      background-color: #262640;
+      height: 60px;
+      border-radius: 50px;
+      justify-content: center;
+      align-items: center;
+      animation-name: searchbox;
+      animation-duration: 2s;
+    }
+    @keyframes searchbox {
+      from {
+        margin-top: 20px;
+        opacity: 0;
+      }
+      to {
+        margin-top: 0px;
+        opacity: 1;
+      }
+    }
+    .icons {
+      display: flex;
+      margin-top: 20px;
+      justify-content: center;
+    }
+    .inn {
+      width: 750px;
+      border-radius: 20px;
+      height: 130px;
+      background-color: #262640;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 13px;
+      padding-top: 2px;
+      animation-name: box;
+      animation-duration: 2s;
+    }
+    @keyframes box {
+      from {
+        scale: 0;
+        opacity: 0;
+      }
+      to {
+        scale: 1;
+        opacity: 1;
+      }
+    }
+    /* #1e1e34 #1c1c39 #34345a #2f2f4d #333352 #353553 */
+    .tag1 {
+      background-color: #34345a;
+      width: 110px;
+      height: 100px;
+      padding-top: 10px;
+      display: flex;
+      /* border: 1px solid #93A5C4; */
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      border-radius: 15px;
+    }
+    #icon1 {
+      width: 50px;
+      height: 50px;
+      border-radius: 20px;
+    }
+    #icon2 {
+      width: 50px;
+      height: 50px;
+      border-radius: 20px;
+    }
+    p {
+      font-size: 15px;
+      font-weight: bold;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    #t1:hover {
+      background-color: #2f2f4d;
+      cursor: pointer;
+      border: 1px solid red;
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px 3px rgb(255, 0, 0);
+    }
+    #t2:hover {
+      background-color: #2f2f4d;
+      cursor: pointer;
+      border: 1px solid #147ffd;
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px 3px #147ffd;
+    }
+    #t4:hover {
+      background-color: #2f2f4d;
+      cursor: pointer;
+      border: 1px solid rgb(235, 217, 136);
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px 3px rgb(235, 217, 136);
+    }
+    #t3:hover {
+      background-color: #2f2f4d;
+      cursor: pointer;
+      border: 1px solid #10a37f;
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px 3px #10a37f;
+    }
+    #t5:hover {
+      background-color: #2f2f4d;
+      cursor: pointer;
+      border: 1px solid rgb(34, 110, 213);
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px 3px rgb(34, 110, 213);
+    }
+    #t6:hover {
+      background-color: #2f2f4d;
+      cursor: pointer;
+      border: 1px solid rgb(219, 68, 55);
+      transform: scale(1.1);
+      transition: 0.3s;
+      box-shadow: 0px 0px 10px 3px rgb(219, 68, 55);
+    }
+    button:hover {
+      transition: 0.2s;
+      transform: scale(1.1);
+    }
+    h1 {
+      color: rgb(53, 105, 178);
+      font-size: 40px;
+    }
+    .clock {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      width: 300px;
+      height: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color:#262640;
+      gap: 10px;
+      border-radius: 50px;
+      color:#E0E0E0;
+      animation-name: clock;
+      animation-duration: 2s;
+      margin-top: 40px;
+    }
+    @keyframes clock {
+      from {
+        transform: scale(0);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+    .middle{
+        width: 500px;
+        margin-top: 120px;
+    }
+    h1{
+        text-align: center;
+        font-size: 50px;
+        margin-left: -110px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #E0E0E0;
+    }
+  </style>
+  <body>
+    <div class="main">
+      <div class="first">
+        
+        <!-- ?<h1>Zulfiqar Ahmad</h1> -->
+         <img id="ahmad" src="/IMG_14181.png" alt="" />
+      </div>
+      <div class="middle">
+        <h1>M Zulfiqar Ahmad</h1>
+      </div>
+      <div class="second">
+          <div class="clock">
+          <span id="hrs">12</span>
+          <span>:</span>
+          <span id="mints">00</span>
+          <span>:</span>
+          <span id="sec">00</span>
+          <span id="pm">PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="search">
+      <div class="box">
+        <form action="https://www.google.com/search" method="GET">
+          <input
+            type="text"
+            name="q"
+            id=""
+            placeholder="Search Google or type a URL"
+          />
+          <button>Search</button>
+        </form>
+      </div>
+    </div>
+    <div class="icons">
+      <div class="inn">
+        <a href="https://www.youtube.com/">
+        <div class="tag1" id="t1">
+          <img id="icon1" src="/art-illustration_1166422-336.avif" alt="" />
+          <p>Youtube</p>
+        </div>
+        </a>
+        <a href="https://gemini.google.com/app">
+        <div class="tag1" id="t2">
+          <img id="icon2" src="/Screenshot 2025-11-29 114917.png" alt="" />
+          <p>Gemini</p>
+        </div>
+        </a>
+        <a href="https://chatgpt.com/">
+        <div class="tag1" id="t3">
+          <img id="icon1" src="/chatgpt.jpg" alt="" />
+          <p>Chatgpt</p>
+        </div>
+        </a>
+        <a href="https://myaccount.google.com/?hl=en_GB&utm_source=OGB&utm_medium=act&gar=WzJd">
+        <div class="tag1" id="t4">
+          <img id="icon1" src="/ahmadcar.jpg" alt="" />
+          <p>Accounts</p>
+        </div>
+        </a>
+        <a href="https://moviebox.ph/">
+        <div class="tag1" id="t5">
+          <img id="icon1" src="/moviebox.jpeg" alt="" />
+          <p>Moviebox</p>
+        </div>
+        </a>
+        <a href="https://mail.google.com/mail/u/0/#inbox">
+        <div class="tag1" id="t6">
+          <img id="icon1" src="/gmail.png" alt="" />
+          <p>Gmail</p>
+        </div>
+        </a>
+      </div>
+    </div>
+  </body>
+  <script src="clock.js"></script>
+</html>

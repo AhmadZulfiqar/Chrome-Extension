@@ -1,0 +1,9 @@
+{
+    "manifest_version": 3,
+    "name": "My First Chrome Extension",
+    "version": "1.0",
+    "description": "This is my first Chrome extension.",
+    "chrome_url_overrides": {
+        "newtab": "extension.html"
+    }
+}
